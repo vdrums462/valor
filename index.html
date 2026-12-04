@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="VALOR — Veteran-Administered League of Oval Racing. Drivers, standings, schedules, results and racing news.">
+  <title>VALOR | Veteran-Administered League of Oval Racing</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="site-shell">
+    <div class="utility-bar">
+      <span class="eyebrow">VETERAN-ADMINISTERED LEAGUE OF OVAL RACING</span>
+      <div class="utility-right"><span class="live-dot"></span> LEAGUE HQ <span class="utility-divider"></span> <span>2026 SEASON</span></div>
+    </div>
+
+    <header class="masthead">
+      <a class="brand" href="#home" aria-label="VALOR home">
+        <img src="images/valor-logo.jpg" alt="VALOR — Veteran-Administered League of Oval Racing">
+      </a>
+      <div class="masthead-copy">
+        <span class="masthead-kicker">THE RACING COMMUNITY</span>
+        <strong>BUILT ON <em>COURAGE.</em> DRIVEN BY COMPETITION.</strong>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    </header>
+
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+      <a class="nav-link active" href="#home" data-page="home">Home</a>
+      <a class="nav-link" href="#drivers" data-page="drivers">Drivers</a>
+      <a class="nav-link" href="#standings" data-page="standings">Standings</a>
+      <a class="nav-link" href="#schedule" data-page="schedule">Schedules</a>
+      <a class="nav-link" href="#results" data-page="results">Results</a>
+      <a class="nav-link" href="#news" data-page="news">News</a>
+      <div class="nav-season">SEASON 2026 <span>▼</span></div>
+    </nav>
+
+    <main>
+      <section class="page active" id="home" aria-labelledby="homeTitle">
+        <div class="hero-grid">
+          <article class="feature-card">
+            <div class="feature-image"></div>
+            <div class="feature-shade"></div>
+            <div class="feature-content">
+              <span class="tag">FEATURED STORY</span>
+              <p class="feature-overline">THE LATEST FROM THE TRACK</p>
+              <h1 id="homeTitle">EVERY LAP<br><span>WRITES THE STORY.</span></h1>
+              <p class="feature-description">Follow the drivers, rivalries, and defining moments shaping the VALOR season.</p>
+              <button class="btn btn-red" data-go="news">Explore the latest <span>→</span></button>
+            </div>
+            <div class="feature-index"><b>01</b><span>/</span> 04</div>
+          </article>
+
+          <aside class="side-stack">
+            <section class="panel next-race">
+              <div class="panel-heading"><span>NEXT EVENT</span><small>ROUND 09</small></div>
+              <div class="race-track-art"></div>
+              <div class="race-location"><span class="track-mark">V</span><div><h2>BRISTOL</h2><p>Motor Speedway</p></div></div>
+              <div class="race-meta"><span>▣ &nbsp; SAT, NOV 14, 2026</span><span>◷ &nbsp; 8:00 PM ET</span></div>
+              <div class="countdown" aria-label="Countdown to next race">
+                <div><strong>05</strong><small>DAYS</small></div><div><strong>07</strong><small>HOURS</small></div><div><strong>24</strong><small>MINS</small></div>
+              </div>
+              <button class="btn btn-blue btn-wide" data-go="schedule">View event details <span>→</span></button>
+            </section>
+            <section class="panel quick-leaders">
+              <div class="panel-heading"><span>CHAMPIONSHIP WATCH</span><small>TOP 3</small></div>
+              <div class="leader-row"><b class="position">01</b><span class="car-number blue">24</span><strong>Tyler Mason</strong><b class="points">362 <small>PTS</small></b></div>
+              <div class="leader-row"><b class="position">02</b><span class="car-number red">18</span><strong>Ryan Collins</strong><b class="points">338 <small>PTS</small></b></div>
+              <div class="leader-row"><b class="position">03</b><span class="car-number silver">88</span><strong>Jason Parker</strong><b class="points">329 <small>PTS</small></b></div>
+              <button class="text-link" data-go="standings">Full championship standings <span>→</span></button>
+            </section>
+          </aside>
+        </div>
+
+        <section class="stat-ribbon">
+          <div class="stat-block"><span class="stat-icon">🏆</span><div><small>POINTS LEADER</small><strong>#24 TYLER MASON</strong><em>362 championship points</em></div></div>
+          <div class="stat-block"><span class="stat-icon">▤</span><div><small>NEXT EVENT</small><strong>BRISTOL MOTOR SPEEDWAY</strong><em>November 14 · 8:00 PM ET</em></div></div>
+          <div class="stat-block"><span class="stat-icon">◉</span><div><small>SEASON PROGRESS</small><strong>8 OF 16 ROUNDS</strong><em>The championship battle is on</em></div></div>
+        </section>
+
+        <div class="section-heading"><div><span class="section-kicker">FROM THE PADDOCK</span><h2>THE LATEST <em>HEADLINES</em></h2></div><button class="text-link" data-go="news">All news →</button></div>
+        <div class="news-grid">
+          <article class="news-card news-one"><div class="news-photo"></div><div class="news-copy"><span class="tag">RACE RECAP</span><h3>Mason holds the line in a Bristol thriller</h3><p>November 8, 2026 <span>•</span> 4 min read</p></div></article>
+          <article class="news-card news-two"><div class="news-photo"></div><div class="news-copy"><span class="tag tag-blue">DRIVER SPOTLIGHT</span><h3>Inside the preparation behind a top-five run</h3><p>November 1, 2026 <span>•</span> 3 min read</p></div></article>
+          <article class="news-card news-three"><div class="news-photo"></div><div class="news-copy"><span class="tag">RACE PREVIEW</span><h3>Bristol brings the season's next big test</h3><p>October 28, 2026 <span>•</span> 5 min read</p></div></article>
+        </div>
+      </section>
+
+      <section class="page" id="drivers">
+        <div class="page-banner"><span class="section-kicker">MEET THE COMPETITORS</span><h1>THE <em>DRIVERS</em></h1><p>Get to know the racers behind the numbers.</p></div>
+        <div class="toolbar"><label class="search-box">⌕ <input id="driverSearch" type="search" placeholder="Search drivers or car number..."></label><select id="driverSort" aria-label="Sort drivers"><option value="points">Sort: Championship points</option><option value="name">Sort: Driver name</option><option value="number">Sort: Car number</option></select></div>
+        <div class="driver-grid" id="driverGrid"></div>
+      </section>
+
+      <section class="page" id="standings">
+        <div class="page-banner"><span class="section-kicker">2026 CHAMPIONSHIP</span><h1>THE <em>STANDINGS</em></h1><p>Every position matters. Every point counts.</p></div>
+        <div class="table-panel"><div class="table-title"><h2>OVERALL DRIVER CHAMPIONSHIP</h2><span>AFTER ROUND 08 / 16</span></div><div class="table-scroll"><table><thead><tr><th>POS</th><th>CAR</th><th>DRIVER</th><th>STARTS</th><th>WINS</th><th>TOP 5</th><th>POINTS</th><th>GAP</th></tr></thead><tbody id="standingsBody"></tbody></table></div></div>
+      </section>
+
+      <section class="page" id="schedule">
+        <div class="page-banner"><span class="section-kicker">MARK YOUR CALENDAR</span><h1>RACE <em>SCHEDULE</em></h1><p>Plan your season. Don't miss a moment.</p></div>
+        <div class="schedule-list" id="scheduleList"></div>
+      </section>
+
+      <section class="page" id="results">
+        <div class="page-banner"><span class="section-kicker">THE CHECKERED FLAG</span><h1>RACE <em>RESULTS</em></h1><p>Race day performance, recorded and remembered.</p></div>
+        <div class="toolbar"><label class="search-box">⌕ <input id="resultSearch" type="search" placeholder="Search event or winner..."></label><span class="toolbar-note">2026 SEASON · COMPLETED ROUNDS</span></div>
+        <div class="results-list" id="resultsList"></div>
+      </section>
+
+      <section class="page" id="news">
+        <div class="page-banner"><span class="section-kicker">ALL ACCESS</span><h1>VALOR <em>NEWSROOM</em></h1><p>Race reports, driver features, and stories from across the league.</p></div>
+        <div class="newsroom-grid" id="newsroomGrid"></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-brand"><img src="images/valor-logo.jpg" alt=""><span>VETERAN-ADMINISTERED LEAGUE OF OVAL RACING</span></div>
+      <div class="footer-bottom"><span>© 2026 VALOR Racing League. All rights reserved.</span><span>COMPETITION • COMMUNITY • RESPECT</span></div>
+    </footer>
+  </div>
+  <script src="js/script.js"></script>
+</body>
+</html>

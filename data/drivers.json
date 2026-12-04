@@ -1,0 +1,83 @@
+[
+  {
+    "n": 24,
+    "name": "Tyler Masonnnngit ",
+    "team": "Valor Performance",
+    "points": 362,
+    "wins": 3,
+    "starts": 8,
+    "top5": 6
+  },
+  {
+    "n": 18,
+    "name": "Ryan Collins",
+    "team": "Redline Racing",
+    "points": 338,
+    "wins": 2,
+    "starts": 8,
+    "top5": 5
+  },
+  {
+    "n": 88,
+    "name": "Jason Parker",
+    "team": "Apex Motorsports",
+    "points": 329,
+    "wins": 1,
+    "starts": 8,
+    "top5": 6
+  },
+  {
+    "n": 4,
+    "name": "Michael Reed",
+    "team": "Northstar Racing",
+    "points": 310,
+    "wins": 1,
+    "starts": 8,
+    "top5": 4
+  },
+  {
+    "n": 21,
+    "name": "Chris Dalton",
+    "team": "Liberty Speed",
+    "points": 308,
+    "wins": 1,
+    "starts": 8,
+    "top5": 4
+  },
+  {
+    "n": 7,
+    "name": "Marcus Hill",
+    "team": "Hill Racing",
+    "points": 287,
+    "wins": 0,
+    "starts": 8,
+    "top5": 3
+  },
+  {
+    "n": 11,
+    "name": "Derek Foster",
+    "team": "Full Throttle",
+    "points": 276,
+    "wins": 0,
+    "starts": 8,
+    "top5": 3
+  },
+  {
+    "n": 52,
+    "name": "Alex Morgan",
+    "team": "Summit Racing",
+    "points": 261,
+    "wins": 0,
+    "starts": 8,
+    "top5": 2
+  },
+  {
+    "n": 9,
+    "name": "Jordan Blake",
+    "team": "Blue Flag Racing",
+    "points": 244,
+    "wins": 0,
+    "starts": 8,
+    "top5": 2
+  }
+]
